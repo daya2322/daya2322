@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on TechnoBren Infotech Pvt. Ltd.<br>I have good knowledge on MERN Stack<br>I am studying on React Native<br>
+I'm currently working on TechnoBren Infotech Pvt. Ltd.<br>I have good knowledge on MERN Stack<br>I am studying on React Native<br>My another GitHub  https://github.com/dayatechnobren
 
 
 ## 🌐 Socials:
